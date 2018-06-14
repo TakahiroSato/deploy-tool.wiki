@@ -1,3 +1,5 @@
-予定
-・fabric
+使用予定
+
+・fabric（ほぼ確定）
+
 ・electron
